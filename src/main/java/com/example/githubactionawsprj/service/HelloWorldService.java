@@ -8,7 +8,7 @@ import org.springframework.stereotype.Service;
 public class HelloWorldService {
 
     private static final Logger LOGGER = LoggerFactory.getLogger(HelloWorldService.class);
-    private static final String MESSAGE = "Hello World!";
+    private static final String MESSAGE = "Hello New World!";
 
     public String sayHello() {
         LOGGER.info(MESSAGE);
