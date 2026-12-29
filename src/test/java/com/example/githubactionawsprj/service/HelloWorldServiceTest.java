@@ -14,8 +14,8 @@ class HelloWorldServiceTest {
     void serviceReturnsAndLogsOneGreeting(CapturedOutput output) {
         String response = new HelloWorldService().sayHello();
 
-        assertThat(response).isEqualTo("Hello World!");
-        assertThat(output.getOut()).isEqualTo("Hello World!" + System.lineSeparator());
+        assertThat(response).isEqualTo("Hello New World!");
+        assertThat(output.getOut()).isEqualTo("Hello New World!" + System.lineSeparator());
         assertThat(output.getErr()).isEmpty();
     }
 }
