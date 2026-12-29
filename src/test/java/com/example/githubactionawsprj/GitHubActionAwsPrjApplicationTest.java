@@ -16,7 +16,7 @@ class GitHubActionAwsPrjApplicationTest {
     void localApplicationPrintsExactlyHelloWorldAndExits(CapturedOutput output) {
         GitHubActionAwsPrjApplication.main(new String[0]);
 
-        assertThat(output.getOut()).isEqualTo("Hello World!" + System.lineSeparator());
+        assertThat(output.getOut()).isEqualTo("Hello New World!" + System.lineSeparator());
         assertThat(output.getErr()).isEmpty();
     }
 
