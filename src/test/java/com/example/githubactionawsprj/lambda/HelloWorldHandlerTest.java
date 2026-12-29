@@ -21,8 +21,8 @@ class HelloWorldHandlerTest {
     void lambdaAcceptsEmptyNullAndPopulatedEvents(Map<String, Object> event, CapturedOutput output) {
         String response = new HelloWorldHandler().handleRequest(event, null);
 
-        assertThat(response).isEqualTo("Hello World!");
-        assertThat(output.getOut()).isEqualTo("Hello World!" + System.lineSeparator());
+        assertThat(response).isEqualTo("Hello New World!");
+        assertThat(output.getOut()).isEqualTo("Hello New World!" + System.lineSeparator());
         assertThat(output.getErr()).isEmpty();
     }
 
@@ -31,11 +31,11 @@ class HelloWorldHandlerTest {
         HelloWorldHandler firstHandler = new HelloWorldHandler();
         HelloWorldHandler secondHandler = new HelloWorldHandler();
 
-        assertThat(firstHandler.handleRequest(Map.of(), null)).isEqualTo("Hello World!");
-        assertThat(firstHandler.handleRequest(null, null)).isEqualTo("Hello World!");
-        assertThat(secondHandler.handleRequest(Map.of(), null)).isEqualTo("Hello World!");
+        assertThat(firstHandler.handleRequest(Map.of(), null)).isEqualTo("Hello New World!");
+        assertThat(firstHandler.handleRequest(null, null)).isEqualTo("Hello New World!");
+        assertThat(secondHandler.handleRequest(Map.of(), null)).isEqualTo("Hello New World!");
         assertThat(output.getOut())
-                .isEqualTo(("Hello World!" + System.lineSeparator()).repeat(3));
+                .isEqualTo(("Hello New World!" + System.lineSeparator()).repeat(3));
         assertThat(output.getErr()).isEmpty();
     }
 
